@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/srj00/OneDrive/Desktop/DataScience Projects/Amazon Deliver
+  time Prediction/mlruns/0/models/m-e7c70593148a4886b8dc79088ea87829/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.7.0
+model_id: m-e7c70593148a4886b8dc79088ea87829
+model_size_bytes: 411845
+model_uuid: m-e7c70593148a4886b8dc79088ea87829
+prompts: null
+run_id: 8663bf991ffa472b97d16fa3c53714f0
+utc_time_created: '2025-12-06 08:18:28.319341'

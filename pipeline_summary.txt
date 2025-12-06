@@ -1,0 +1,10 @@
+AMAZON DELIVERY TIME PREDICTION - PIPELINE RESULTS
+================================================================================
+
+Best Model: Random Forest
+
+Model Performance Metrics:
+                   train_rmse  test_rmse  train_mae  test_mae  train_r2   test_r2
+Linear Regression    0.314834   0.557695   0.249840  0.457720  0.935177  0.664701
+Random Forest        0.199933   0.229885   0.155350  0.191000  0.973858  0.943028
+Gradient Boosting    0.000038   0.416835   0.000032  0.351014  1.000000  0.812687

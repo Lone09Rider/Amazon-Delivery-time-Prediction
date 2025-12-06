@@ -1,0 +1,24 @@
+# Requirements File for Amazon Delivery Time Prediction Project
+# Install with: pip install -r requirements.txt
+
+# Data Processing and Analysis
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+xgboost>=1.5.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Model Tracking and Experimentation
+mlflow>=1.20.0
+
+# Web Application
+streamlit>=1.0.0
+
+# Utilities
+python-dateutil>=2.8.2
+pytz>=2021.3
